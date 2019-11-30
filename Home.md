@@ -7,7 +7,7 @@
 ## Triinu Prants - Sherlocki omanik
 ## Kärt Miidla - Nööbi omanik
 # Milline on tiimisisene tööjaotus?
-### **Kristiina** tegi kõik Chucki lehel, kirjutas pealehele teksti ja leidis, et kõik täpitähed on tark vahetada sümbolite vastu, sest muidu ei pruugi mitte miski enam töötada ning erinevates seadetes ei näeb tekst erinev välja.
+### **Kristiina** tegi kõik Chucki lehel, kirjutas pealehele teksti ja leidis, et kõik täpitähed on tark vahetada sümbolite vastu, sest muidu ei pruugi mitte miski enam töötada ning erinevates seadetes näeb tekst erinev välja.
 ### **Triinu** tegi kõik Sherlocki lehel, pealehe stiili, piltidega lingid ja _google maps_'i vidina.
 ### **Kärt** tegi kõik Nööbi lehel ja igale lehele üles menüüriba. Lisas ka lingi, mis viib loomade annetuslehele.
 # Millised raskused esinesid? Mida õppisite?
