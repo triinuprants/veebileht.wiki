@@ -14,7 +14,7 @@
 ### Kõige suuremaks raskuseks oli teha nii, et see leht igas seadmes töötaks ja ilus välja näeks.
 ### Probleeme tekitas see ka, et meie jaoks olid _git_-i _branch_-id üks suur müsteerium, seega tegime kõike _master branch_-is ja tuli lahendada 2 _merge conflict_-i.
 ### Aga töö käigus õppisime väga hästi mõtlema nendele olukordadele, mis võivad probleeme tekitada. Samuti sai selgemaks, miks _html_-is ja _css_-is on kõik _tag_-id ja asjad just nii nagu nad on. Päris paljud asjad said juba nii selgeks, et saaks unepealt ja ilma ühegi juhiseta teha.
-# Kasutatud materjalid:
+# Abiks olnud veebilehed:
 ### https://stackoverflow.com
 ### https://www.w3schools.com
 ### https://codepen.io
