@@ -9,7 +9,7 @@
 # Milline on tiimisisene tööjaotus?
 ### **Kristiina** tegi kõik Chucki lehel, kirjutas pealehele teksti ja leidis, et kõik täpitähed on tark vahetada sümbolite vastu, sest muidu ei pruugi mitte miski enam töötada ning erinevates seadetes ei näeb tekst erinev välja.
 ### **Triinu** tegi kõik Sherlocki lehel, pealehe stiili, piltidega lingid ja _google maps_'i vidina.
-### **Kärt** tegi kõik Nööbi lehel ja igale lehele üles menüüriba.
+### **Kärt** tegi kõik Nööbi lehel ja igale lehele üles menüüriba. Lisas ka lingi, mis viib loomade annetuslehele.
 # Millised raskused esinesid? Mida õppisite?
 ### Kõige suuremaks raskuseks oli teha nii, et see leht igas seadmes töötaks ja ilus välja näeks.
 ### Probleeme tekitas see ka, et meie jaoks olid _git_-i _branch_-id üks suur müsteerium, seega tegime kõike _master branch_-is ja tuli lahendada 2 _merge conflict_-i.
